@@ -1,0 +1,11 @@
+{
+  "name": "smart-dataset-explorer",
+  "version": "1.0.0",
+  "description": "AI-Powered Automated Data Analysis Tool",
+  "scripts": {
+    "dev": "venv\\Scripts\\streamlit run app.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
